@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Sample Tshirt",
+    "description": "Comfortable cotton T-shirt",
+    "price": 399,
+    "image": "/uploads/tshirt.jpg",
+    "countInStock": 12
+  },
+  {
+    "name": "Wireless Headphones",
+    "description": "Bluetooth over-ear headphones",
+    "price": 2499,
+    "image": "/uploads/headphones.jpg",
+    "countInStock": 7
+  },
+  {
+    "name": "Coffee Mug",
+    "description": "Ceramic mug 350ml",
+    "price": 249,
+    "image": "/uploads/mug.jpg",
+    "countInStock": 30
+  }
+]
